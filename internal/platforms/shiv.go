@@ -41,7 +41,7 @@ type shrutiDownloadResponse struct {
 }
 
 func init() {
- Register(75, newShrutiAPIPlatform())
+ Register(85, newShrutiAPIPlatform())
 }
 
 func newShrutiAPIPlatform() *ShrutiAPIPlatform {
